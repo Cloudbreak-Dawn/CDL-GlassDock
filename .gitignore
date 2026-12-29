@@ -1,0 +1,5 @@
+bin/
+obj/
+_verify/
+app/*.exe
+
